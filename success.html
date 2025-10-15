@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/styles_navbar.css">
+  <link rel="stylesheet" href="css/styles_success.css">
+  <title>Payment Success</title>
+</head>
+<body>
+  <header>
+        <nav class="navbar">
+          <div class="hamburger" onclick="toggleMenu()">
+            &#9776;
+          </div>
+          <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="aboutUs.html">About Us</a></li>
+            <li><a href="contactUs.html">Contact Us</a></li>
+          </ul>
+        </nav>
+  </header>
+  <div class="container-success">
+    <div class="success-message">You have successfully entered your credit card details</div>
+    <div class="card-info">
+      <strong>Debit / Credit Card</strong>
+      <img src="images/mastercard.png" alt="Card Image">
+      <img src="images/visa.png" alt="Card Image">
+      <p id="confirmationMessage"></p>
+    </div>
+
+    <div class="thank-you">
+      <h2>Thank you for your purchase!</h2>
+      <p>Your order is being processed.</p>
+  </div>
+
+  <script src="js/success_script.js"></script>
+  <script src="js/hamburgerMenu.js"></script>
+</body>
+</html>
